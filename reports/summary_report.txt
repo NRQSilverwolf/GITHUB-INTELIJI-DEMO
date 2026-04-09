@@ -1,0 +1,17 @@
+===== COURSE SUMMARY REPORT =====
+Course Code: Advanced Programming
+Course Name: CS101
+Total Students: 9
+Class Average: 79.00
+Top Student: Mariam Ahmed (95.00)
+
+===== STUDENT DETAILS =====
+Student{studentId='S009', name='Malak Hossam', grades=[58.0, 62.0, 60.0, 65.0, 55.0], average=60.0, letterGrade='D'}
+Student{studentId='S007', name='Youssef Mahmoud', grades=[78.0, 82.0, 80.0, 79.0, 85.0], average=80.8, letterGrade='B'}
+Student{studentId='S008', name='Zeinab Tarek', grades=[88.0, 92.0, 86.0, 90.0, 94.0], average=90.0, letterGrade='A'}
+Student{studentId='S005', name='Abdullah Khan', grades=[45.0, 50.0, 48.0, 52.0, 55.0], average=50.0, letterGrade='F'}
+Student{studentId='S006', name='Mariam Ahmed', grades=[95.0, 92.0, 98.0, 94.0, 96.0], average=95.0, letterGrade='A'}
+Student{studentId='S003', name='Omar Hassan', grades=[92.0, 88.0, 94.0, 96.0, 91.0], average=92.2, letterGrade='A'}
+Student{studentId='S004', name='Fatima Ibrahim', grades=[65.0, 70.0, 72.0, 68.0, 75.0], average=70.0, letterGrade='C'}
+Student{studentId='S001', name='Ahmed Mohamed', grades=[85.0, 90.0, 78.0, 92.0, 88.0], average=86.6, letterGrade='B'}
+Student{studentId='S002', name='Sara Ali', grades=[88.0, 76.0, 95.0, 89.0, 84.0], average=86.4, letterGrade='B'}
